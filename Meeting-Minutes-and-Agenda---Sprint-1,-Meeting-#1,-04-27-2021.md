@@ -33,7 +33,8 @@ Blog post 1 will focus primarily on constructing neural networks. The post will 
 ### Coding Task 
 Blog post 1 task will be about making a network of neurons and making it perform a trivial task. We will be training it with a data set found online as well as testing the accuracy of the model.
 
+Meeting ended on 4:51 PM by Scrum Master Kevin Moreland
+
 ## Roles
 Scrum Master: Kevin
-
 Meeting Minutes Scribe: Joon
