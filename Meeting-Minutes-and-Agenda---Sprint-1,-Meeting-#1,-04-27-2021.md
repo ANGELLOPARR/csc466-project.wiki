@@ -12,7 +12,7 @@ Decide on our blog post topic and the exercise we will implement.
 ## Meeting Minutes
 27 April 2021
 
-Meeting started on 4:07 PM by Angello Parrolivelli
+Meeting started on 4:07 PM by Scrum Master Kevin Moreland
 
 ### Members Present 
 Angello Parrolivelli 
@@ -21,7 +21,7 @@ Kevin Moreland
 
 Joon Lee 
 
-### Members Present 
+### Members Absesnt
 (none) 
 
 ### Medium
