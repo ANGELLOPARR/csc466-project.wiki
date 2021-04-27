@@ -10,9 +10,29 @@ Decide on our blog post topic and the exercise we will implement.
 4) Setup Medium blog accounts
 
 ## Meeting Minutes
+27 April 2021
 
+Meeting started on 4:07 PM by Angello Parrolivelli
+
+### Members Present 
+Angello Parrolivelli 
+
+Kevin Moreland 
+
+Joon Lee 
+
+### Members Present 
+(none) 
+
+### Medium
+Blog posts will be posted on Medium, where members will all author and co-author.
+
+### Blog Post 1
+Blog post 1 will focus primarily on constructing neural networks. The post will detail instructions on how to make a neural network. Blog post will also be accompanied with a coding task. We will also be discussing the ethical issues surrounding neural networks.
+
+### Coding Task 
+Blog post 1 task will be about making a network of neurons and making it perform a trivial task. We will be training it with a data set found online as well as testing the accuracy of the model.
 
 ## Roles
 Scrum Master: Kevin
-
 Meeting Minutes Scribe: Joon
