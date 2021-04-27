@@ -28,7 +28,7 @@ Joon Lee
 Blog posts will be posted on Medium, where members will all author and co-author.
 
 ### Blog Post 1
-Blog post 1 will focus primarily on constructing neural networks. The post will detail instructions on how to make a neural network. Blog post will also be accompanied with a coding task. We will also be discussing the ethical issues surrounding neural networks.
+Blog post 1 will focus primarily on constructing neural networks. Firstly, the article will go over neurons, activation functions, etc. and then once the basics on a neuron has been covered, the post will detail instructions on how to put them together and make a neural network. Blog post will also be accompanied with a coding task. We will also be discussing the ethical issues surrounding neural networks.
 
 ### Coding Task 
 Blog post 1 task will be about making a network of neurons and making it perform a trivial task. We will be training it with a data set found online as well as testing the accuracy of the model.
