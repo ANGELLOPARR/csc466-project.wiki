@@ -35,4 +35,5 @@ Blog post 1 task will be about making a network of neurons and making it perform
 
 ## Roles
 Scrum Master: Kevin
+
 Meeting Minutes Scribe: Joon
