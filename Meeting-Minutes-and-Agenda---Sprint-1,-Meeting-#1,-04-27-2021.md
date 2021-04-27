@@ -14,4 +14,5 @@ Decide on our blog post topic and the exercise we will implement.
 
 ## Roles
 Scrum Master: Kevin
+
 Meeting Minutes Scribe: Joon
