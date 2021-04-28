@@ -12,7 +12,7 @@ Decide on our blog post topic and the exercise we will implement.
 ## Meeting Minutes
 27 April 2021
 
-Meeting started on 4:07 PM by Scrum Master Kevin Moreland
+* Meeting started on 4:07 PM by Scrum Master Kevin Moreland *
 
 ### Members Present 
 Angello Parrolivelli 
@@ -33,7 +33,7 @@ Blog post 1 will focus primarily on constructing neural networks. Firstly, the a
 ### Coding Task 
 Blog post 1 task will be about making a network of neurons and making it perform a trivial task. We are unsure about what dataset we will use or what the neural network will do, but these will be decided with spikes in the sprint. We will be training the NN with the dataset found online as well as testing the accuracy of the model.
 
-Meeting ended on 4:59 PM by Scrum Master Kevin Moreland
+* Meeting ended on 4:59 PM by Scrum Master Kevin Moreland *
 
 ## Roles
 Scrum Master: Kevin
