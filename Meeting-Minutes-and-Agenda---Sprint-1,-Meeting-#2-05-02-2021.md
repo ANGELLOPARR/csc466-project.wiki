@@ -3,6 +3,7 @@
 Members attending:
 - Kevin Moreland
 - Angello Parrolivelli
+- Joon Lee
 
 Scrum master: Kevin Moreland
 
