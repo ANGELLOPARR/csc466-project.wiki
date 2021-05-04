@@ -36,4 +36,9 @@ The tools we're going to use will be from Keras as they have an easy-to-use libr
   * Validation vs test set ; overfitting
   * Loss functions
   * Optimizer functions
+* Exercise steps:
+  1. Get the data from source into DataFrame
+  2. Split into train, validation, and test
+  3. Build and train neural network
+  4. Get accuracy metrics and graphs
 * (MAYBE) This will also cover some Pandas as we will need it for holding data? Maybe we'll just mention the tools and have links for docs?
