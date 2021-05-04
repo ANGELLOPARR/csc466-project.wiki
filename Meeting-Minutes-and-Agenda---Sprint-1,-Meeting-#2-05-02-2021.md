@@ -24,7 +24,7 @@ Decide on the exercise we will implement for our blog post #1, start coding the 
 
 The dataset we've decided to use is the Iris flower dataset. It has multiple output classes and thus we can teach users about having a multiple-neuron network. Furthermore, the data requires some encoding of the output variables. This and the loss function are good teaching points that we talked about in class.
 
-The tools we're going to use will be from sci-kit learn as they have an easy-to-use library for neural networks with really good documentation. We're also going to use Pandas for data cleanup, storage, etc.
+The tools we're going to use will be from Keras as they have an easy-to-use library for neural networks with really good documentation. We're also going to use Pandas for data cleanup, storage, etc.
 
 #### Blog post outline
 
