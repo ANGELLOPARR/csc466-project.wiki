@@ -6,7 +6,7 @@ Members attending:
 
 Scrum master: Kevin Moreland
 
-Meeting minutes by: Angello Parrolivelli
+Meeting minutes: Angello Parrolivelli
 
 ## Meeting goal
 
