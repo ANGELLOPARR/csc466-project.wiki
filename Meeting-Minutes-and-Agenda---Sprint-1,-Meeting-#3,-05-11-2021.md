@@ -27,4 +27,5 @@ Present attendants:
 Kevin, Joon, Angello
 
 Scrum Master: Kevin
+
 Meeting Minutes Scribe: Kevin
