@@ -11,6 +11,7 @@ We will discuss:
 2. Pick specific topics for either Decision by Committee or Unsupervised Learning.
 3. Decide on an exercise we can implement based on the topics we wish to cover.
 4. Fill out the sprint backlog and assign tasks.
+5. Discuss ethical implications in using either Decision by Committee or Unsupervised Learning.
 
 
 # Meeting Minutes
