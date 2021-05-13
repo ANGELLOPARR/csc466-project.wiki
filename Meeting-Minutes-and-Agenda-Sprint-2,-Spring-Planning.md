@@ -13,4 +13,5 @@ We will discuss:
 
 # Roles
 Scrum Master: Joon 
+
 Scribe: Kevin Moreland 
