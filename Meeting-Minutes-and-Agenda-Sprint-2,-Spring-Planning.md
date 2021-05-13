@@ -12,6 +12,11 @@ We will discuss:
 3. Decide on an exercise we can implement based on the topics we wish to cover.
 4. Fill out the sprint backlog and assign tasks.
 
+
+# Meeting Minutes
+* We decided we are interested in further exploring K-means and focusing our blog article on this
+* We discussed and researched possible datasets, and decided to use the same iris data set from our blog post #1, but to ignore the target column and treat it as unsupervised learning
+
 # Roles
 Scrum Master: Joon 
 
