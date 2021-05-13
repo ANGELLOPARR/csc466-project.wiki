@@ -15,7 +15,8 @@ We will discuss:
 
 # Meeting Minutes
 * We decided we are interested in further exploring K-means and focusing our blog article on this
-* We discussed and researched possible datasets, and decided to use the same iris data set from our blog post #1, but to ignore the target column and treat it as unsupervised learning
+* We discussed and researched possible datasets, and decided to use the same iris data set from our blog post #1, but to ignore the target column and treat it as unsupervised learning. This allows us to compare supervised and unsupervised learning as well.
+* 
 
 # Roles
 Scrum Master: Joon 
