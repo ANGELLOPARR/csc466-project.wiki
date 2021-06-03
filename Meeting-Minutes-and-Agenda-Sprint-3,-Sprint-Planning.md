@@ -14,6 +14,7 @@ We will discuss:
 # Meeting Minutes
 * We can make a blog post covering: Principle Component Analysis, collaborative filtering, ensemble learning, natural language processing
 * We will make a classification with NLP where we classify text as spam mail or not
+* (we filled out ticket items)
 
 # Roles
 Scrum Master: Angello
