@@ -20,3 +20,5 @@ We will discuss:
 Scrum Master: Angello
 
 Scribe: Kevin Moreland 
+
+All members present
