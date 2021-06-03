@@ -20,7 +20,7 @@ We will discuss:
 * (we filled out ticket items)
 
 # Roles
-Scrum Master: Angello
+Scrum Master: Angello Parrolivelli
 
 Scribe: Kevin Moreland 
 
