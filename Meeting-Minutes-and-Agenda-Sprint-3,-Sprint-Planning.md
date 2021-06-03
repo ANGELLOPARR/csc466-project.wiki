@@ -14,6 +14,9 @@ We will discuss:
 # Meeting Minutes
 * We can make a blog post covering: Principle Component Analysis, collaborative filtering, ensemble learning, natural language processing
 * We will make a classification with NLP where we classify text as spam mail or not
+* This will include discussions about stemming, lemmatizing, vectorizing text (BOW vs TF-IDF), and the pitfalls of NLP.
+* Dataset to use for now will be: https://www.kaggle.com/karthickveerakumar/spam-filter
+* Plan is to use a neural network, though this might change during implementation.
 * (we filled out ticket items)
 
 # Roles
