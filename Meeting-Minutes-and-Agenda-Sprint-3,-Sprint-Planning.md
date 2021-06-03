@@ -1,1 +1,20 @@
-Meeting Minutes and Agenda Sprint 2, Spring Planning
+# Agenda
+
+## Meeting goal
+
+Decide on our blog post topic and the exercise we will implement.
+
+## Meeting tasks
+
+We will discuss:
+1. What topics we have covered so far and which one we are interested in diving deeper into
+2. Decide on an exercise to implement
+
+
+# Meeting Minutes
+* We can make a blog post covering: Principle Component Analysis, collaborative filtering, ensemble learning
+
+# Roles
+Scrum Master: Angello
+
+Scribe: Kevin Moreland 
